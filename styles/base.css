@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --bg-home: url("../assets/img/background.png");
+}
+
+@theme {
+  --font-sans: "Roboto", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+    background-color: #F6F7F8;
+}
+
+button {
+  cursor: pointer;
+}

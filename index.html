@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Chef</title>
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"/>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./styles/output.css" />
+</head>
+
+<body>
+    <header class="w-full h-105 bg-zinc-900 bg-(image:--bg-home) bg-cover bg-center">
+        <div class="w-full h-full flex flex-col justify-center items-center">
+            <img src="./assets/img/logo-sem-fundo.png" alt="Logo da Hamburgueiria"
+                class="h-32 w-32 rounded-full shadow-lg hover:scale-110 duration-200" />
+
+            <h1 class="text-4xl mt-4 mb-2 font-bold text-white">Burger Chef</h1>
+
+            <span class="text-white font-medium">Rua Itabaiana, 110, Santo André - SP</span>
+
+            <div class="bg-green-600 px-4 py-1 rounded-lg mt-5 " id="date-span">
+                <span class="text-white font-medium">Seg á dom - 18:00 as 23:00</span>
+            </div>
+        </div>
+    </header>
+
+    <main  id="menu">
+        <nav class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur shadow-sm">
+            <ul class="flex items-center justify-start gap-6 px-3 py-3 overflow-x-auto whitespace-nowrap text-lg font-bold
+                        md:justify-center md:gap-10 md:text-2xl md:py-4">
+               
+                <li><a href="#burgers-section">Burges</a></li>
+        
+                <li><a href="#bebidas-section">Bebidas</a></li>
+        
+                <li><a href="#acompanhamentos-section">Acompanhamentos</a></li>
+        
+                <li><a href="#molhos-section">Molhos</a></li>
+
+                <li><a href="#sobremesas-section">Sobremesas</a></li>
+            </ul>
+            <hr class="opacity-40">
+        </nav>
+
+        <section id="burgers-section" class="mx-auto max-w-7xl px-2 my-2 scroll-mt-24">
+            <h3 class=" text-2xl md:text-3xl font-bold text-center mt-9 mb-6">
+                Burges
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-3 mb-16">
+                <div class="flex gap-2">
+                    <img src="./assets/img/Salad-Burger.png" alt="Salad Burger" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Salad Burger</p>
+                        <p class="text-sm">Pão com gergelim, 1 burguer 160g, queijo prato, alface, tomate, cebola roxa e ketchup</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 24,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Salad Burger" data-price="24.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="flex gap-2">
+                    <img src="./assets/img/Chicken-Burger.png" alt="Chicken Burger" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Chicken Burger</p>
+                        <p class="text-sm">Pão com gergelim, frango empanado 160g, queijo prato, picles, alface e tomate</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 24,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Chicken Burger" data-price="24.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="flex gap-2">
+                    <img src="./assets/img/Onion-Burger.png" alt="Onion Burger" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Onion Burger</p>
+                        <p class="text-sm">Pão com gergelim, 1 burguer 160g, onions empanadas, queijo prato e molho barbecue</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 29,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Onion Burger" data-price="29.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="flex gap-2">
+                    <img src="./assets/img/Double-Cheddar.png" alt="Double Cheddar" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Double Cheddar</p>
+                        <p class="text-sm">Pão brioche, 2 burgers 160g e queijo cheddar cremoso</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 29,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Double Cheddar" data-price="29.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="flex gap-2">
+                    <img src="./assets/img/Gorgonzola-Burger.png" alt="Gorgonzola Burger" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Gorgonzola Burger</p>
+                        <p class="text-sm">Pão brioche, 2 burguers 160g, queijo gorgonzola cremoso e bacon</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 34,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Gorgonzola Burger" data-price="34.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Hot-Burger.png" alt="Hot Burger" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Hot Burger</p>
+                        <p class="text-sm">Pão com gergelim, 1 burger 160g, pimenta jalapeño, vinagrete, queijo prato e molho picante</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 34,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Hot Burger" data-price="34.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bebidas-section" class="mx-auto max-w-7xl px-2 my-2 scroll-mt-24">
+            <h3 class=" text-2xl md:text-3xl font-bold text-center mt-9 mb-6">
+                Bebidas
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-3 mb-16">
+                <div class="flex gap-2">
+                    <img src="./assets/img/coca-cola.png" alt="Coca-Cola Lata" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Coca-Cola</p>
+                        <p class="text-sm">Coca-cola lata 350ml</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 9,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Coca-Cola Lata" data-price="9.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/guarana.png" alt="Guarana Lata" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Guaraná Antarctica</p>
+                        <p class="text-sm">Guaraná antarctica lata 350ml</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 9,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Guarana Lata" data-price="9.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/fanta-laranja.png" alt="Fanta Laranja Lata" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Fanta Laranja</p>
+                        <p class="text-sm">Fanta laranja lata 350ml</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 9,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Fanta Laranja Lata" data-price="9.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/fanta-uva.png" alt="Fanta Uva Lata" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Fanta Uva</p>
+                        <p class="text-sm">Fanta uva lata 350ml</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 9,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Fanta Uva Lata" data-price="9.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/suco-laranja.png" alt="Suco Laranja" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Suco de Laranja</p>
+                        <p class="text-sm">Suco de laranja natural 500ml</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 14,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Suco Laranja" data-price="14.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/suco-limao.png" alt="Suco Limao" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Suco de Limão</p>
+                        <p class="text-sm">Suco de limão natural 500ml</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 14,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Suco Limao" data-price="14.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="acompanhamentos-section" class="mx-auto max-w-7xl px-2 my-2 scroll-mt-24">
+            <h3 class=" text-2xl md:text-3xl font-bold text-center mt-9 mb-6">
+                Acompanhamentos
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-3 mb-16">
+                <div class="flex gap-2">
+                    <img src="./assets/img/Acompanhamento-Batata.png" alt="Batata Cheddar e Bacon" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Batata Cheddar e Bacon</p>
+                        <p class="text-sm">Porção de batata frita  500g com cheddar cremoso e bacon. Acompanha Ketchup</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 29,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Batata Cheddar e Bacon" data-price="29.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Acompanhamento-Onion.png" alt="Onion Rings" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Onion Rings</p>
+                        <p class="text-sm">Porção de onion rings 500g. Acompanha Ketchup</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 29,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Onion Rings" data-price="29.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Acompanhamento-Nuggets.png" alt="Nuggets" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Nuggets</p>
+                        <p class="text-sm">Porção de nuggets 500g. Acompanha Ketchup</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 24,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Nuggets" data-price="24.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Acompanhamento-Coxinha.png" alt="Coxinhas" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Coxinhas</p>
+                        <p class="text-sm">Porção de coxinhas 7un (70g). Acompanha Ketchup</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 24,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Coxinhas" data-price="24.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="molhos-section" class="mx-auto max-w-7xl px-2 my-2 scroll-mt-24">
+            <h3 class=" text-2xl md:text-3xl font-bold text-center mt-9 mb-6">
+                Molhos
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-3 mb-16">
+                <div class="flex gap-2">
+                    <img src="./assets/img/Molho-Ketchup.png" alt="Ketchup" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Ketchup</p>
+                        <p class="text-sm">Molho de ketchup 80g</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 4,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Ketchup" data-price="4.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Molho-Mostarda.png" alt="Mostarda" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Mostarda</p>
+                        <p class="text-sm">Molho de mostarda 80g</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 4,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Mostarda" data-price="4.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Molho-Maionese-Temperada.png" alt="Maionese Temperada" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Maionese Temperada</p>
+                        <p class="text-sm">Molho de maionese temperada 80g</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 4,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Maionese Temperada" data-price="4.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Molho-Rose.png" alt="Rose" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Rose</p>
+                        <p class="text-sm">Molho rose 80g</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 4,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Rose" data-price="4.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Molho-Cheddar.png" alt="Cheddar" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Cheddar</p>
+                        <p class="text-sm">Molho cheddar 80g</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 4,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Cheddar" data-price="4.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Molho-Barbecue.png" alt="Barbecue" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Barbecue</p>
+                        <p class="text-sm">Molho barbecue 80g</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 4,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Barbecue" data-price="4.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobremesas-section" class="mx-auto max-w-7xl px-2 my-2 scroll-mt-24">
+            <h3 class=" text-2xl md:text-3xl font-bold text-center mt-9 mb-6">
+                Sobremesas
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-3 mb-16">
+                <div class="flex gap-2">
+                    <img src="./assets/img/Sobremesa-Milkshake.png" alt="Milkshake" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Milkshake</p>
+                        <p class="text-sm">Milkshake 400ml. <br>Sabores: Morango, Chocolate ou Doce de Leite</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 14,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Milkshake" data-price="14.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Sobremesa-Brownie.png" alt="Brownie" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Brownie</p>
+                        <p class="text-sm">Brownie chocolatudo com noses. 300g (1 unidade)</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 14,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Brownie" data-price="14.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Sobremesa-Cookie.png" alt="Cookie" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Cookie</p>
+                        <p class="text-sm">Cookies tradicionais com gotas de chocolate. 240g (2 unidades)</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 9,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Cookie" data-price="9.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <img src="./assets/img/Sobremesa-Mousse.png" alt="Mousse" class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300" />
+        
+                    <div class="w-full">
+                        <p class="font-bold">Mousse</p>
+                        <p class="text-sm">Mousse 250ml. <br>Sabores: Chocolate, Morango, Limão e Maracujá</p>
+        
+                        <div class="flex items-center gap-2 justify-between mt-3">
+                            <p class="font-bold text-lg ">R$ 9,90</p>
+                            <button class="bg-gray-900 px-5 rounded add-to-cart-btn" data-name="Mousse" data-price="9.90">
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="bg-black/60 w-full h-full fixed top-0 left-0 z-99 items-center justify-center hidden">
+        <div class="bg-white p-5 rounded-md min-w-[90%] md:min-w-150 max-h-[90%]">
+            <h2 class="text-center font-bold text-2xl mb-2">Meu carrinho</h2>
+
+            <div id="cart-items" class="flex justify-between mb-2 flex-col overflow-y-auto max-h-[50vh] pr-2"></div>
+
+            <p class="font-bold">Total: <span id="cart-total">0.00</span></p>
+
+            <p class="font-bold mt-4">Endereço de entrega:</p>
+            <input type="text" id="address" placeholder="Digite seu endereço completo" class="w-full border-2 p-1 rounded my-1">
+
+            <p id="address-warn" class="text-red-500 hidden">Digite seu endereço completo!</p>
+
+            <div class="flex items-center justify-between mt-5 w-full">
+                <button id="close-modal-btn">Fechar</button>
+                <button id="checkout-btn" class="bg-green-500 text-white px-4 py-1 rounded">Finalizar pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="w-full bg-red-500 py-3 fixed bottom-0 z-40 flex items-center justify-center">
+        <button class="flex items-center gap-2 text-white font-bold" id="cart-btn">
+            (<span id="cart-count">0</span>) Veja meu carrinho
+            <i class="fa fa-cart-plus text-lg text-white"></i>
+        </button>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script type="module" src="/services/base.js"></script>
+</body>
+
+</html>
